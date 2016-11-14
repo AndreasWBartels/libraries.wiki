@@ -4,10 +4,10 @@ Gramma: [see](https://raw.githubusercontent.com/AndreasWBartels/libraries/master
 
 ## Build System Interagtion
 
-### [Maven Integration](https://github.com/AndreasWBartels/libraries/wiki/JSSD/Maven-Integration)
-### [ANT Task](https://github.com/AndreasWBartels/libraries/wiki/JSSD/ANT-Task)
+### [Maven Integration](https://github.com/AndreasWBartels/libraries/wiki/JSSD-Maven-Integration)
+### [ANT Task](https://github.com/AndreasWBartels/libraries/wiki/JSSD-ANT-Task)
 
 ## Data Type definition
 
-### [Maven Integration](https://github.com/AndreasWBartels/libraries/wiki/JSSD/Object)
-### [Maven Integration](https://github.com/AndreasWBartels/libraries/wiki/JSSD/Members)
+### [Maven Integration](https://github.com/AndreasWBartels/libraries/wiki/JSSD-Object)
+### [Maven Integration](https://github.com/AndreasWBartels/libraries/wiki/JSSD-Members)
