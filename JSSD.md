@@ -1,5 +1,5 @@
 JSON like gramma Data Type definition language and Java class generator for Jackson Framework
-Serializer/Deserializer 
+JSON-structure reading and writing
 
 Gramma: [see](https://raw.githubusercontent.com/AndreasWBartels/libraries/master/commons/tools/Tools_Definition_Schema_Json/src/main/antlr4/net/anwiba/tools/definition/schema/json/gramma/JSSD.g4)
 
@@ -18,16 +18,16 @@ Gramma: [see](https://raw.githubusercontent.com/AndreasWBartels/libraries/master
 
 ## Annotations
 
-### JssdArraysNotNullable
-### JssdBuilder
-### JssdEquals
-### JssdExtends
-### JssdFactory
-### JssdImmutable
-### JssdName
-### JssdNamedValueProvider
-### JssdNoProperty
-### JssdNotNullable
-### JssdPrimitivesEnabled
-### JssdProperties
-### JssdUnknownMember
+### [JssdArraysNotNullable](https://github.com/AndreasWBartels/libraries/wiki/JSSD-JssdArraysNotNullable)
+### [JssdBuilder](https://github.com/AndreasWBartels/libraries/wiki/JSSD-JssdBuilder)
+### [JssdEquals](https://github.com/AndreasWBartels/libraries/wiki/JSSD-JssdEquals)
+### [JssdExtends](https://github.com/AndreasWBartels/libraries/wiki/JSSD-JssdExtends)
+### [JssdFactory](https://github.com/AndreasWBartels/libraries/wiki/JSSD-JssdFactory)
+### [JssdImmutable](https://github.com/AndreasWBartels/libraries/wiki/JSSD-JssdImmutable)
+### [JssdName](https://github.com/AndreasWBartels/libraries/wiki/JSSD-JssdNamedValueProvider)
+### [JssdNamedValueProvider](https://github.com/AndreasWBartels/libraries/wiki/JSSD-)
+### [JssdNoProperty](https://github.com/AndreasWBartels/libraries/wiki/JSSD-JssdNoProperty)
+### [JssdNotNullable](https://github.com/AndreasWBartels/libraries/wiki/JSSD-JssdNotNullable)
+### [JssdPrimitivesEnabled](https://github.com/AndreasWBartels/libraries/wiki/JSSD-JssdPrimitivesEnabled)
+### [JssdProperties](https://github.com/AndreasWBartels/libraries/wiki/JSSD-JssdProperties)
+### [JssdUnknownMember](https://github.com/AndreasWBartels/libraries/wiki/JSSD-JssdUnknownMember)
