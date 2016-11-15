@@ -15,7 +15,7 @@ net/anwiba/json/schema/example/bar.jssd
 ```
 ---
 ### result
-net/anwiba/json/schema/exampleBar.java
+net/anwiba/json/schema/example/Bar.java
 ```java
 //Copyright (c) 2016 by Andreas W. Bartels
 package net.anwiba.json.schema.example;
