@@ -13,3 +13,4 @@ Gramma: [see](https://raw.githubusercontent.com/AndreasWBartels/libraries/master
 ### [Member definition](https://github.com/AndreasWBartels/libraries/wiki/JSSD-Members)
 ### [Binding definition](https://github.com/AndreasWBartels/libraries/wiki/JSSD-Binding)
 ### [Comments](https://github.com/AndreasWBartels/libraries/wiki/JSSD-Comments)
+### [Inheritance](https://github.com/AndreasWBartels/libraries/wiki/JSSD-Inheritance)
