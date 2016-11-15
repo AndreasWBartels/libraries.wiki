@@ -10,7 +10,7 @@ maven/build.xml
 </project>
 ```
 ---
-
+jssc/build.xml
 ```xml
 <?xml version="1.0"?>
 <project name="jssc" basedir=".." xmlns:artifact="antlib:org.apache.maven.artifact.ant">
@@ -39,9 +39,8 @@ maven/build.xml
 
 </project>
 ```
-jssc/build.xml
-
-
+---
+build.xml
 ```xml
 <project basedir="." xmlns:artifact="antlib:org.apache.maven.artifact.ant">
 
@@ -63,4 +62,3 @@ jssc/build.xml
 
 </project>
 ```
-build.xml
