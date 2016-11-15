@@ -1,7 +1,7 @@
 ### Definition
 
 net/anwiba/json/schema/example/bar.jssd
-```json
+```
 /*
 * Beispiel Struktur
 */
