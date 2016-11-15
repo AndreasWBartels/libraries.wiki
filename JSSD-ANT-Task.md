@@ -1,4 +1,4 @@
-```xml|name=foo
+```xml,name=foo
 <?xml version="1.0"?>
 <project name="maven" basedir=".." xmlns:artifact="antlib:org.apache.maven.artifact.ant">
   <property name="maven-ant-tasks.jar" value="lib/maven-ant-tasks-2.1.3.jar" />
