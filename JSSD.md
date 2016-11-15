@@ -9,5 +9,5 @@ Gramma: [see](https://raw.githubusercontent.com/AndreasWBartels/libraries/master
 
 ## Data Type definition
 
-### [Maven Integration](https://github.com/AndreasWBartels/libraries/wiki/JSSD-Object)
-### [Maven Integration](https://github.com/AndreasWBartels/libraries/wiki/JSSD-Members)
+### [Object definition](https://github.com/AndreasWBartels/libraries/wiki/JSSD-Object)
+### [Member definition](https://github.com/AndreasWBartels/libraries/wiki/JSSD-Members)
