@@ -14,3 +14,19 @@ Gramma: [see](https://raw.githubusercontent.com/AndreasWBartels/libraries/master
 ### [Binding definition](https://github.com/AndreasWBartels/libraries/wiki/JSSD-Binding)
 ### [Comments](https://github.com/AndreasWBartels/libraries/wiki/JSSD-Comments)
 ### [Inheritance](https://github.com/AndreasWBartels/libraries/wiki/JSSD-Inheritance)
+
+## Annotations
+
+### JssdArraysNotNullable
+### JssdBuilder
+### JssdEquals
+### JssdExtends
+### JssdFactory
+### JssdImmutable
+### JssdName
+### JssdNamedValueProvider
+### JssdNoProperty
+### JssdNotNullable
+### JssdPrimitivesEnabled
+### JssdProperties
+### JssdUnknownMember
