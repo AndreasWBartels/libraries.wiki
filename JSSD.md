@@ -3,6 +3,8 @@ JSON-structure reading and writing
 
 Gramma: [see](https://raw.githubusercontent.com/AndreasWBartels/libraries/master/commons/tools/Tools_Definition_Schema_Json/src/main/antlr4/net/anwiba/tools/definition/schema/json/gramma/JSSD.g4)
 
+Complex example see project [Commons Json](https://github.com/AndreasWBartels/libraries/tree/master/commons/advanced/Commons_Json)
+
 ## Build System Interagtion
 
 ### [Maven Integration](https://github.com/AndreasWBartels/libraries/wiki/JSSD-Maven-Integration)
