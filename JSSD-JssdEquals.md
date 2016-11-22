@@ -1,5 +1,7 @@
 Adding equals and hashCode method to data type
 
+### Definition
+
 net/anwiba/generated/test/bean/spatialReference.jssd
 ```json
 @JssdEquals
@@ -8,6 +10,8 @@ net/anwiba/generated/test/bean/spatialReference.jssd
 "wkt" : <String> null
 }
 ```
+---
+### result
 
 ```java
 
@@ -58,5 +62,6 @@ public class SpatialReference {
         return ObjectUtilities.hashCode(this.wkid, this.wkt);
     }
 
-}```
+}
+```
 ---
