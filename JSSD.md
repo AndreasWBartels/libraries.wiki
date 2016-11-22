@@ -10,8 +10,7 @@ Complex example see project [Commons Json](https://github.com/AndreasWBartels/li
 ## JUG Karlsruhe speech 2016.11.16
 
 [[/slides/title.png]]  
-[slides](https://github.com/AndreasWBartels/libraries/wiki/slides/20161116_JUG_Karlsruhe_-_JSSD.pdf)  
-[[/slides/20161116_JUG_Karlsruhe_-_JSSD.pdf]]  
+[Download slides](https://github.com/AndreasWBartels/libraries/wiki/slides/20161116_JUG_Karlsruhe_-_JSSD.pdf)  
 
 ## Build System Interagtion
 
