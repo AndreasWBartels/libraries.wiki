@@ -3,7 +3,7 @@ JSON-structure reading and writing
 
 Gramma: [see](https://raw.githubusercontent.com/AndreasWBartels/libraries/master/commons/tools/Tools_Definition_Schema_Json/src/main/antlr4/net/anwiba/tools/definition/schema/json/gramma/JSSD.g4)
 
-JSSD data type definitions with results see. Test in project [Tools Definition Schema Json](https://github.com/AndreasWBartels/libraries/tree/master/commons/tools/Tools_Definition_Schema_Json/src/test/resources/net/anwiba/tools/definition/schema/json/generator/java/bean)
+JSSD data type definitions with results see, tests in project [Tools Definition Schema Json](https://github.com/AndreasWBartels/libraries/tree/master/commons/tools/Tools_Definition_Schema_Json/src/test/resources/net/anwiba/tools/definition/schema/json/generator/java/bean)
 
 Complex example see project [Commons Json](https://github.com/AndreasWBartels/libraries/tree/master/commons/advanced/Commons_Json)
 
