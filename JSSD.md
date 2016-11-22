@@ -1,5 +1,4 @@
-JSON like gramma Data Type definition language and Java class generator for Jackson Framework
-JSON-structure reading and writing
+JSSD stand for JSon Schema Definition and is a JSON like gramma Data Type definition language and Java class generator for Jackson Framework to read and write JSON-structures.
 
 Gramma: [see](https://raw.githubusercontent.com/AndreasWBartels/libraries/master/commons/tools/Tools_Definition_Schema_Json/src/main/antlr4/net/anwiba/tools/definition/schema/json/gramma/JSSD.g4)
 
