@@ -18,7 +18,7 @@ jssc/build.xml
   <import file="maven/build.xml" />
 
   <artifact:dependencies pathId="jssc.class.path" settingsFile="${user.home}/.m2/settings.xml">
-    <dependency groupId="net.anwiba.commons.tools" artifactId="anwiba-tools-definition-schema-json" version="0.0.1-SNAPSHOT" />
+    <dependency groupId="net.anwiba.commons.tools" artifactId="anwiba-tools-definition-schema-json" version="1.0.1" />
   </artifact:dependencies>
 
   <macrodef name="jssc.generate">
