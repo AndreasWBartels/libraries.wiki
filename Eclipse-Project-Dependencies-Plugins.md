@@ -44,7 +44,7 @@ ANWIBA Java Tools -> Project Dependencies
 ![scanned dependencies](https://github.com/AndreasWBartels/libraries/wiki/plugins/project-dependencies-plugin-scanned.png)
 
 * the workspace scan is necessary. 
-* from method bodies absolute referenced Types, couldn't be found
+* from method bodies absolute referenced types, couldn't be found
 
 ## save project dependencies and save projects intersection dependencies as graphml-file
 
