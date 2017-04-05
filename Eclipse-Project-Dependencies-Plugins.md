@@ -55,6 +55,6 @@ ANWIBA Java Tools -> Project Dependencies
 
 ## navigation
 
-to navigation to selected table entries, double click the entry
+navigate to selected table entries, double click the entry
 
 ---
