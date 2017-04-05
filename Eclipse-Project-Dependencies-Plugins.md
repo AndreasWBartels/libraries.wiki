@@ -26,5 +26,7 @@ Window -> Show View -> Others...
 
 ![show view](https://github.com/AndreasWBartels/libraries/wiki/plugins/project-dependencies-plugin-show-view.png)
 
-choose 
+choose ANWIBA Java Tools -> Project Dependencies
+
+
 ---
