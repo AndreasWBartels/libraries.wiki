@@ -2,8 +2,6 @@ The eclipse project dependencies plugin, use the eclipse workspace model to visu
 
 ![Plugin view](https://github.com/AndreasWBartels/libraries/wiki/plugins/project-dependencies-plugin.png)
 
-### Features
-
 ### Install
 
 [Download plugins](https://github.com/AndreasWBartels/libraries/wiki/plugins/anwiba-eclipse-distribution-1.0.24-distribution.zip)
@@ -28,5 +26,19 @@ Window -> Show View -> Others...
 
 ANWIBA Java Tools -> Project Dependencies
 
+
+### Features
+
+* run - workspace model scan
+* save project dependencies as graphml-file
+* save projects intersection dependencies as graphml-file
+* normalize graph enable/disable (minimum or all dependencies as edge)
+* save used libraries list
+* save name hit maps
+* switch enable/disable (link view with package explorer selection)
+
+## workspace model scan
+
+the workspace scan is necessary. 
 
 ---
