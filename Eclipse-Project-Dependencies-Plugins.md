@@ -36,9 +36,23 @@ ANWIBA Java Tools -> Project Dependencies
 * save used libraries list
 * save name hit maps
 * switch enable/disable (link view with package explorer selection)
+* navigation
+
 
 ## workspace model scan
 
-the workspace scan is necessary. 
+![scanned dependencies](https://github.com/AndreasWBartels/libraries/wiki/plugins/project-dependencies-plugin-scanned.png)
+
+* the workspace scan is necessary. 
+* from method bodies absolute referenced Types, couldn't be found
+
+## save project dependencies and save projects intersection dependencies as graphml-file
+
+* the result is an yed compatible graphml-file.
+* if java system property "net.anwiba.eclipse.project.dependency.yed.jar" is configured, eclipse launch yed
+
+## navigation
+
+to navigation to selected table entries, double click the entry
 
 ---
