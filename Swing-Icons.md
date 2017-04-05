@@ -10,8 +10,10 @@ Examples see projects:
 /libraries/tree/master/commons/swing/core/gnome-icons
 /libraries/tree/master/commons/swing/core/gtk-contrast-high-icons
 /libraries/tree/master/commons/swing/core/oxygen-icons
+
 and 
-libraries/commons/swing/core/Commons_Swing_Core/
+
+/libraries/commons/swing/core/Commons_Swing_Core/
 
 
 [see Eclipse Swing Icons Plugin for eclipse integration](https://github.com/AndreasWBartels/libraries/wiki/Eclipse-Swing-Icons-Plugins)
