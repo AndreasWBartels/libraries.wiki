@@ -1,5 +1,19 @@
 ![Plugin view](https://github.com/AndreasWBartels/libraries/wiki/plugins/swing-icons-plugin.png)
 
+## disy ctm speech 2016.11.16
+
+[[/slides/20100401_Icons_in_JGISShell-title.png]]  
+[Download slides](https://github.com/AndreasWBartels/libraries/wiki/slides/20100401_Icons_in_JGISShell.pdf)  
+
+Examples see projects:
+
+/libraries/tree/master/commons/swing/core/gnome-icons
+/libraries/tree/master/commons/swing/core/gtk-contrast-high-icons
+/libraries/tree/master/commons/swing/core/oxygen-icons
+and 
+libraries/commons/swing/core/Commons_Swing_Core/
+
+
 [see Eclipse Swing Icons Plugin for eclipse integration](https://github.com/AndreasWBartels/libraries/wiki/Eclipse-Swing-Icons-Plugins)
 
 ---
