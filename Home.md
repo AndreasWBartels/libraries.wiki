@@ -2,8 +2,8 @@ Welcome to the libraries wiki!
 
 ### [JSSD](https://github.com/AndreasWBartels/libraries/wiki/JSSD)
 
-### [Swing Icons](https://github.com/AndreasWBartels/libraries/wiki/SwingIcons)
+### [Swing Icons](https://github.com/AndreasWBartels/libraries/wiki/Swing-Icons)
 
-### [Eclipse Plugins](https://github.com/AndreasWBartels/libraries/wiki/EclipsePlugins)
-#### [Eclipse Swing Icons Plugin](https://github.com/AndreasWBartels/libraries/wiki/EclipseSwingIconsPlugins)
-#### [Eclipse Project Dependencies Plugin](https://github.com/AndreasWBartels/libraries/wiki/EclipseProjectDependenciesPlugins)
+### [Eclipse Plugins](https://github.com/AndreasWBartels/libraries/wiki/Eclipse-Plugins)
+#### [Eclipse Swing Icons Plugin](https://github.com/AndreasWBartels/libraries/wiki/Eclipse-Swing-Icons-Plugins)
+#### [Eclipse Project Dependencies Plugin](https://github.com/AndreasWBartels/libraries/wiki/Eclipse-Project-Dependencies-Plugins)
