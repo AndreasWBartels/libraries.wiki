@@ -1,6 +1,6 @@
 ![Plugin view](https://github.com/AndreasWBartels/libraries/wiki/plugins/swing-icons-plugin.png)
 
-## disy ctm speech 2016.11.16
+## disy ctm speech 2010.04.01
 
 [[/slides/20100401_Icons_in_JGISShell-title.png]]  
 [Download slides](https://github.com/AndreasWBartels/libraries/wiki/slides/20100401_Icons_in_JGISShell.pdf)  
