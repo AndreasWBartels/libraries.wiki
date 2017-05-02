@@ -6,7 +6,7 @@ JSSD data type definitions with results see, tests in project [Tools Definition 
 
 Complex example see project [Commons Json](https://github.com/AndreasWBartels/libraries/tree/master/commons/advanced/Commons_Json)
 
-## Publication
+## [Publication](https://github.com/AndreasWBartels/libraries/wiki/Publication)
 ### [JUG Karlsruhe](http://jug-ka.de/) speech 2016.11.16
 
 [[/slides/title.png]]  
