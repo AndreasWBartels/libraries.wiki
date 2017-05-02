@@ -7,10 +7,10 @@
 
 Examples see projects:
 
-* /libraries/tree/master/commons/swing/core/gnome-icons
-* /libraries/tree/master/commons/swing/core/gtk-contrast-high-icons
-* /libraries/tree/master/commons/swing/core/oxygen-icons
-* /libraries/commons/swing/core/Commons_Swing_Core/
+* [gnome-icons](https://github.com/AndreasWBartels/libraries/tree/master/commons/swing/core/gnome-icons)
+* [gtk-contrast-high-icons](https://github.com/AndreasWBartels/libraries//libraries/tree/master/commons/swing/core/gtk-contrast-high-icons)
+* [oxygen-icons](https://github.com/AndreasWBartels/libraries//libraries/tree/master/commons/swing/core/oxygen-icons)
+* [commons-swing-core](https://github.com/AndreasWBartels/libraries//libraries/commons/swing/core/Commons_Swing_Core/)
 
 [see Eclipse Swing Icons Plugin for eclipse integration](https://github.com/AndreasWBartels/libraries/wiki/Eclipse-Swing-Icons-Plugins)
 
