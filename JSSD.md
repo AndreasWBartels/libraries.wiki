@@ -9,7 +9,8 @@ Complex example see project [Commons Json](https://github.com/AndreasWBartels/li
 ## [Publication]
 ### [JUG Karlsruhe](http://jug-ka.de/) speech 2016.11.16
 
-[[/slides/title.png]](https://github.com/AndreasWBartels/libraries/wiki/slides/20161116_JUG_Karlsruhe_-_JSSD.pdf)
+[[/slides/title.png]]
+[download](https://github.com/AndreasWBartels/libraries/wiki/slides/20161116_JUG_Karlsruhe_-_JSSD.pdf)
 
 ### [Java aktuell article 2017-02](https://github.com/AndreasWBartels/libraries/wiki/article/Andreas-W-Bartels-JSON-Schema-Driven-Development-in-Java-mit-JSSD.pdf)  
 
