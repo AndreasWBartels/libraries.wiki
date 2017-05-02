@@ -6,8 +6,11 @@ JSSD data type definitions with results see, tests in project [Tools Definition 
 
 Complex example see project [Commons Json](https://github.com/AndreasWBartels/libraries/tree/master/commons/advanced/Commons_Json)
 
-## [Publication](https://github.com/AndreasWBartels/libraries/wiki/Publication)
-### [JUG Karlsruhe speech 2016-11](https://github.com/AndreasWBartels/libraries/wiki/slides/20161116_JUG_Karlsruhe_-_JSSD.pdf)
+## [Publication]
+### [JUG Karlsruhe](http://jug-ka.de/) speech 2016.11.16
+
+[[/slides/title.png]](https://github.com/AndreasWBartels/libraries/wiki/slides/20161116_JUG_Karlsruhe_-_JSSD.pdf)
+
 ### [Java aktuell article 2017-02](https://github.com/AndreasWBartels/libraries/wiki/article/Andreas-W-Bartels-JSON-Schema-Driven-Development-in-Java-mit-JSSD.pdf)  
 
 ## Schemas
