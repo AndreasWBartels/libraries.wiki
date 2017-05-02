@@ -12,7 +12,10 @@ Complex example see project [Commons Json](https://github.com/AndreasWBartels/li
 [[/slides/title.png]]
 [download](https://github.com/AndreasWBartels/libraries/wiki/slides/20161116_JUG_Karlsruhe_-_JSSD.pdf)
 
-### [Java aktuell article 2017-02](https://github.com/AndreasWBartels/libraries/wiki/article/Andreas-W-Bartels-JSON-Schema-Driven-Development-in-Java-mit-JSSD.pdf)  
+### [Java actuell](http://www.ijug.eu/java-aktuell/das-magazin.html) 2017-02
+
+[Article - JSON Schema-Driven Development in
+Java mit JSSD](https://github.com/AndreasWBartels/libraries/wiki/article/Andreas-W-Bartels-JSON-Schema-Driven-Development-in-Java-mit-JSSD.pdf)  
 
 ## Schemas
 
