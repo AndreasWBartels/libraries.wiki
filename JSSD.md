@@ -8,7 +8,7 @@ Complex example see project [Commons Json](https://github.com/AndreasWBartels/li
 
 ## Publication
 
-### [Java aktuell](http://www.ijug.eu/java-aktuell/der-newsletter.html) 2017-02
+### [Java aktuell](http://www.ijug.eu/java-aktuell/der-newsletter.html) 02-2017
 
 [Article - JSON Schema-Driven Development in
 Java mit JSSD](https://github.com/AndreasWBartels/libraries/wiki/article/Andreas-W-Bartels-JSON-Schema-Driven-Development-in-Java-mit-JSSD.pdf)  
