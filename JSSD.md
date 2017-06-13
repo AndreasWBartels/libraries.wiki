@@ -16,10 +16,10 @@ Complex example see project [Commons Json](https://github.com/AndreasWBartels/li
 
 ## Schemas
 
-* [ARC GIS Rest](https://github.com/AndreasWBartels/JGISShell/tree/master/doc/schema/net/anwiba/gis/arcgis/rest/v10_0)
-* [GeoJson](https://github.com/AndreasWBartels/JGISShell/tree/master/doc/schema/net/anwiba/gis/geo/json/v01_0)
-* [GPSD Response](https://github.com/AndreasWBartels/JGISShell/tree/master/doc/schema/net/anwiba/gis/gps/gpsd/response)
-* [Mapbox tilejson](https://github.com/AndreasWBartels/JGISShell/tree/master/doc/schema/net/anwiba/gis/mapbox/tilejson/v02_0)
+* [ARC GIS Rest](https://github.com/AndreasWBartels/JGISShell/tree/master/doc/schema/net/anwiba/spatial/arcgis/rest/v10_0)
+* [GeoJson](https://github.com/AndreasWBartels/JGISShell/tree/master/doc/schema/net/anwiba/spatial/geo/json/v01_0)
+* [GPSD Response](https://github.com/AndreasWBartels/JGISShell/tree/master/doc/schema/net/anwiba/spatial/gps/gpsd/response)
+* [Mapbox tilejson](https://github.com/AndreasWBartels/JGISShell/tree/master/doc/schema/net/anwiba/spatial/mapbox/tilejson/v02_0)
 * [Simple JSON Schema](https://github.com/AndreasWBartels/JGISShell/tree/master/doc/schema/net/anwiba/commons/json/schema/v1_0)
 
 ## Build System Interagtion
