@@ -17,36 +17,36 @@ Complex example see project [Commons Json](https://github.com/AndreasWBartels/li
 ## Schemas
 
 * [ARC GIS Rest](https://github.com/AndreasWBartels/JGISShell/tree/master/doc/schema/net/anwiba/spatial/arcgis/rest/v10_0)
-* [GeoJson](https://github.com/AndreasWBartels/libraries/tree/master/spatial/core/data/Gis_Geo_Json/src/main/schema/net/anwiba/spatial/geo/json/v01_0)
-* [GPSD Response](https://github.com/AndreasWBartels/libraries/tree/master/spatial/core/data/Gis_Gpsd/src/main/schema/net/anwiba/spatial/gps/gpsd/response)
+* [GeoJson](https://github.com/AndreasWBartels/JGISShell/tree/master/doc/schema/net/anwiba/spatial/geo/json/v01_0)
+* [GPSD Response](https://github.com/AndreasWBartels/JGISShell/tree/master/doc/schema/net/anwiba/spatial/gps/gpsd/response)
 * [Mapbox tilejson](https://github.com/AndreasWBartels/JGISShell/tree/master/doc/schema/net/anwiba/spatial/mapbox/tilejson/v02_0)
-* [Simple JSON Schema](https://github.com/AndreasWBartels/libraries/tree/master/commons/advanced/Commons_Json/src/main/schema/net/anwiba/commons/json/schema/v1_0)
+* [Simple JSON Schema](https://github.com/AndreasWBartels/JGISShell/tree/master/doc/schema/net/anwiba/commons/json/schema/v1_0)
 
 ## Build System Interagtion
 
-### [Maven Integration](https://github.com/AndreasWBartels/libraries/wiki/jssd/Maven-Integration)
-### [ANT Task](https://github.com/AndreasWBartels/libraries/wiki/jssd/ANT-Task)
+### [Maven Integration](https://github.com/AndreasWBartels/libraries/wiki/JSSD-Maven-Integration)
+### [ANT Task](https://github.com/AndreasWBartels/libraries/wiki/JSSD-ANT-Task)
 
 ## Data Type definition
 
-### [Object definition](https://github.com/AndreasWBartels/libraries/wiki/jssd/Object)
-### [Member definition](https://github.com/AndreasWBartels/libraries/wiki/jssd/Members)
-### [Binding definition](https://github.com/AndreasWBartels/libraries/wiki/jssd/Binding)
-### [Comments](https://github.com/AndreasWBartels/libraries/wiki/jssd/Comments)
-### [Inheritance](https://github.com/AndreasWBartels/libraries/wiki/jssd/Inheritance)
+### [Object definition](https://github.com/AndreasWBartels/libraries/wiki/JSSD-Object)
+### [Member definition](https://github.com/AndreasWBartels/libraries/wiki/JSSD-Members)
+### [Binding definition](https://github.com/AndreasWBartels/libraries/wiki/JSSD-Binding)
+### [Comments](https://github.com/AndreasWBartels/libraries/wiki/JSSD-Comments)
+### [Inheritance](https://github.com/AndreasWBartels/libraries/wiki/JSSD-Inheritance)
 
 ## Annotations
 
-### [JssdArraysNotNullable](https://github.com/AndreasWBartels/libraries/wiki/jssd/JssdArraysNotNullable)
-### [JssdBuilder](https://github.com/AndreasWBartels/libraries/wiki/jssd/JssdBuilder)
-### [JssdEquals](https://github.com/AndreasWBartels/libraries/wiki/jssd/JssdEquals)
-### [JssdExtends](https://github.com/AndreasWBartels/libraries/wiki/jssd/JssdExtends)
-### [JssdFactory](https://github.com/AndreasWBartels/libraries/wiki/jssd/JssdFactory)
-### [JssdImmutable](https://github.com/AndreasWBartels/libraries/wiki/jssd/JssdImmutable)
-### [JssdName](https://github.com/AndreasWBartels/libraries/wiki/jssd/JssdName)
-### [JssdNamedValueProvider](https://github.com/AndreasWBartels/libraries/wiki/jssd/JssdNamedValueProvider)
-### [JssdNoProperty](https://github.com/AndreasWBartels/libraries/wiki/jssd/JssdNoProperty)
-### [JssdNotNullable](https://github.com/AndreasWBartels/libraries/wiki/jssd/JssdNotNullable)
-### [JssdPrimitivesEnabled](https://github.com/AndreasWBartels/libraries/wiki/jssd/JssdPrimitivesEnabled)
-### [JssdProperties](https://github.com/AndreasWBartels/libraries/wiki/jssd/JssdProperties)
-### [JssdUnknownMember](https://github.com/AndreasWBartels/libraries/wiki/jssd/ssdUnknownMember)
+### [JssdArraysNotNullable](https://github.com/AndreasWBartels/libraries/wiki/JSSD-JssdArraysNotNullable)
+### [JssdBuilder](https://github.com/AndreasWBartels/libraries/wiki/JSSD-JssdBuilder)
+### [JssdEquals](https://github.com/AndreasWBartels/libraries/wiki/JSSD-JssdEquals)
+### [JssdExtends](https://github.com/AndreasWBartels/libraries/wiki/JSSD-JssdExtends)
+### [JssdFactory](https://github.com/AndreasWBartels/libraries/wiki/JSSD-JssdFactory)
+### [JssdImmutable](https://github.com/AndreasWBartels/libraries/wiki/JSSD-JssdImmutable)
+### [JssdName](https://github.com/AndreasWBartels/libraries/wiki/JSSD-JssdName)
+### [JssdNamedValueProvider](https://github.com/AndreasWBartels/libraries/wiki/JSSD-JssdNamedValueProvider)
+### [JssdNoProperty](https://github.com/AndreasWBartels/libraries/wiki/JSSD-JssdNoProperty)
+### [JssdNotNullable](https://github.com/AndreasWBartels/libraries/wiki/JSSD-JssdNotNullable)
+### [JssdPrimitivesEnabled](https://github.com/AndreasWBartels/libraries/wiki/JSSD-JssdPrimitivesEnabled)
+### [JssdProperties](https://github.com/AndreasWBartels/libraries/wiki/JSSD-JssdProperties)
+### [JssdUnknownMember](https://github.com/AndreasWBartels/libraries/wiki/JSSD-JssdUnknownMember)
