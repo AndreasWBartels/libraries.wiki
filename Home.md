@@ -1,6 +1,8 @@
 Welcome to the libraries wiki!
 
 ### [JSSD](https://github.com/AndreasWBartels/libraries/wiki/JSSD)
+#### [GeoJSON](https://github.com/AndreasWBartels/libraries/wiki/GeoJSON)
+#### [GPSD](https://github.com/AndreasWBartels/libraries/wiki/GPSD)
 
 ### [Swing Icons](https://github.com/AndreasWBartels/libraries/wiki/Swing-Icons)
 
