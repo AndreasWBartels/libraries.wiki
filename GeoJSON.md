@@ -14,12 +14,12 @@ and [rfc7946](https://tools.ietf.org/html/rfc7946)
 
 ## usage
 see tests 
-[read] (https://github.com/AndreasWBartels/libraries/blob/master/spatial/core/data/Gis_Geo_Json/src/test/java/net/anwiba/spatial/geo/json/v01_0/GeoJsonV01_0UnmarshallerTest.java)
+[read](https://github.com/AndreasWBartels/libraries/blob/master/spatial/core/data/Gis_Geo_Json/src/test/java/net/anwiba/spatial/geo/json/v01_0/GeoJsonV01_0UnmarshallerTest.java)
 ``` 
     final GeoJsonObjectUnmarshaller<Geometry> unmarshaller = this.factory.create(Geometry.class);
     Geometry geometry = unmarshaller.unmarshal("{\"type\" :\"Point\", \"coordinates\" :[100.0,0.0]}");
 ```
 
-[write] (https://github.com/AndreasWBartels/libraries/blob/master/spatial/core/data/Gis_Geo_Json/src/test/java/net/anwiba/spatial/geo/json/v01_0/GeoJsonV01_0MarshallerTest.java)
+[write](https://github.com/AndreasWBartels/libraries/blob/master/spatial/core/data/Gis_Geo_Json/src/test/java/net/anwiba/spatial/geo/json/v01_0/GeoJsonV01_0MarshallerTest.java)
 
 ---
