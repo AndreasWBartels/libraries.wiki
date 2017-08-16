@@ -21,6 +21,7 @@ see [JSSD](https://github.com/AndreasWBartels/libraries/tree/master/spatial/core
 ### Nominatim
 
 see [description](http://geojson.org/geojson-spec.html)
+
 see [JSSD](https://github.com/AndreasWBartels/libraries/tree/master/spatial/core/data/Gis_Osm/src/main/schema/net/anwiba/spatial/osm/nominatim/schema/v01_0)
 
 #### usage
