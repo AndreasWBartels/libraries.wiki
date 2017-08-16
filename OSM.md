@@ -12,10 +12,28 @@
 ### Overpass
 
 see [Overpass Json API](http://overpass-api.de/output_formats.html#json)
+
 see [JSSD](https://github.com/AndreasWBartels/libraries/tree/master/spatial/core/data/Gis_Osm/src/main/schema/net/anwiba/spatial/osm/overpass/schema/v00_6)
 
 #### usage
 ``` 
+    String urlString = "http://overpass.osm.rambler.ru/cgi/interpreter?data=[out:json];rel(50.746,7.154,50.748,7.157);out;"
+
+    OverpassJsonObjectsUnmarshaller<OverpassObject> unmarshaller = new OverpassJsonObjectsUnmarshaller()
+        .create(OverpassObject.class);
+
+    IHttpRequestExecutor httpRequestExecutor = new HttpRequestExcecutorFactory(
+        new HttpClientConnectionManagerProvider()).create();
+    ConvertingHttpRequestExecutor requestExecutor = new ConvertingHttpRequestExecutor(httpRequestExecutor);
+    List<OverpassObject> objects = requestExecutor.execute(
+        canceler,
+        () -> RequestBuilder.get(urlString).build(),
+        (IResultProducer<List<Place>>) (
+            inputStream,
+            statusCode,
+            statusMessage,
+            contentType,
+            contentEncoding) -> unmarshaller.unmarshal(inputStream));
 ```
 
 ### Nominatim
@@ -46,3 +64,11 @@ see [JSSD](https://github.com/AndreasWBartels/libraries/tree/master/spatial/core
 ```
 
 ---
+Dependencies for samples
+```
+<dependency>
+  <groupId>net.anwiba.commons</groupId>
+  <artifactId>anwiba-commons-http</artifactId>
+  <version>1.0.52</version>
+</dependency>
+```
