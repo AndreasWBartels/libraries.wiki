@@ -2,13 +2,13 @@
 
 ### Install
 
-[Download plugins](https://github.com/AndreasWBartels/libraries/wiki/plugins/anwiba-eclipse-distribution-1.0.25-distribution.zip)
+[Download plugins](https://github.com/AndreasWBartels/libraries/wiki/plugins/anwiba-eclipse-distribution-1.0.52-distribution.zip)
 
 Copy the following folders into your eclipse plugins folder
 
-* plugins/net.anwiba.eclipse.icons-1.0.25
-* plugins/net.anwiba.eclipse.libraries-1.0.25
-* plugins/net.anwiba.eclipse.commons-1.0.25
+* plugins/net.anwiba.eclipse.icons-1.0.52
+* plugins/net.anwiba.eclipse.libraries-1.0.52
+* plugins/net.anwiba.eclipse.commons-1.0.52
 
 Open plugin view:
 
