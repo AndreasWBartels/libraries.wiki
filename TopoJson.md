@@ -1,6 +1,6 @@
 ## TopoJSON
 
-see [GeoJSON](https://github.com/topojson/topojson-specification/blob/master/README.md)
+see [TopoJSON](https://github.com/topojson/topojson-specification/blob/master/README.md)
 
 ## maven
 ```
