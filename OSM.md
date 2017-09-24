@@ -69,6 +69,6 @@ Dependencies for samples
 <dependency>
   <groupId>net.anwiba.commons</groupId>
   <artifactId>anwiba-commons-http</artifactId>
-  <version>1.0.52</version>
+  <version>1.0.58</version>
 </dependency>
 ```
