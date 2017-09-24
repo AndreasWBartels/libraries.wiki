@@ -3,7 +3,9 @@ Welcome to the libraries wiki!
 ## [JSSD](https://github.com/AndreasWBartels/libraries/wiki/JSSD)
 #### [GeoJSON](https://github.com/AndreasWBartels/libraries/wiki/GeoJSON)
 #### [GPSD-Client](https://github.com/AndreasWBartels/libraries/wiki/GPSD-Client)
-#### [OSM](https://github.com/AndreasWBartels/libraries/wiki/OSM)
+#### [Open Street Map (OSM)](https://github.com/AndreasWBartels/libraries/wiki/OSM)
+#### [Open Routing Service (ORS)](https://github.com/AndreasWBartels/libraries/wiki/ORS)
+#### [TopoJson](https://github.com/AndreasWBartels/libraries/wiki/TopoJson)
 
 ## [Swing Icons](https://github.com/AndreasWBartels/libraries/wiki/Swing-Icons)
 
