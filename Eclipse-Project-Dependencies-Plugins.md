@@ -8,9 +8,9 @@ The eclipse project dependencies plugin, use the eclipse workspace model to visu
 
 Copy the following folders into your eclipse plugins folder
 
-* plugins/net.anwiba.eclipse.project.dependencies-1.0.68
-* plugins/net.anwiba.eclipse.libraries-1.0.68
-* plugins/net.anwiba.eclipse.commons-1.0.68
+* plugins/net.anwiba.eclipse.project.dependencies-1.0.76
+* plugins/net.anwiba.eclipse.libraries-1.0.76
+* plugins/net.anwiba.eclipse.commons-1.0.76
 
 [Download and install yed](https://www.yworks.com/products/yed/download)
 
