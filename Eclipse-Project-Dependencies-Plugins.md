@@ -4,7 +4,7 @@ The eclipse project dependencies plugin, use the eclipse workspace model to visu
 
 ### Install
 
-[Download plugins](https://github.com/AndreasWBartels/libraries/wiki/plugins/anwiba-eclipse-distribution-1.0.68-distribution.zip)
+[Download plugins](https://github.com/AndreasWBartels/libraries/wiki/plugins/anwiba-eclipse-distribution-1.0.76-distribution.zip)
 
 Copy the following folders into your eclipse plugins folder
 
