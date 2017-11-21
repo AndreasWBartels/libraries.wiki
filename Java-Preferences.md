@@ -20,8 +20,8 @@
 ![show view](https://github.com/AndreasWBartels/libraries/wiki/images/preferences.png)
 
 ## usage
-see tests for [read](https://github.com/AndreasWBartels/libraries/blob/master/commons/swing/advanced/Commons_Swing_Preferences/src/test/java/net/anwiba/commons/swing/preferences/demo/PreferencesPaneDemo.java)
-and [read](https://github.com/AndreasWBartels/libraries/blob/master/commons/swing/advanced/Commons_Swing_Preferences/src/main/java/net/anwiba/commons/swing/preferences/PreferencesDialogAction.java)
+See [demo](https://github.com/AndreasWBartels/libraries/blob/master/commons/swing/advanced/Commons_Swing_Preferences/src/test/java/net/anwiba/commons/swing/preferences/demo/PreferencesPaneDemo.java)
+and edit dialog lauch [action](https://github.com/AndreasWBartels/libraries/blob/master/commons/swing/advanced/Commons_Swing_Preferences/src/main/java/net/anwiba/commons/swing/preferences/PreferencesDialogAction.java)
 
 
 ---
