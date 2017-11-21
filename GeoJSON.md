@@ -8,7 +8,7 @@ and [rfc7946](https://tools.ietf.org/html/rfc7946)
 <dependency>
   <groupId>net.anwiba.spatial</groupId>
   <artifactId>anwiba-spatial-data-geo-json</artifactId>
-  <version>1.0.58</version>
+  <version>1.0.76</version>
 </dependency>
 ```
 
