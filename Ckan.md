@@ -21,7 +21,6 @@ see Ckan [homepage](http://ckan.org/), [documentation](http://docs.ckan.org/en/l
         contentEncoding,
         inputStream) -> new CkanJsonResponseUnmarshallerFactory().create(PackageSearchResultResponse.class).unmarshal(
             inputStream);
-    
      final IObjectRequestExecutorBuilder<PackageSearchResultResponse> builder = new ObjectRequestExecutorBuilderFactory()
          .create();
      try (final IObjectRequestExecutor<PackageSearchResultResponse> requestExecutor = builder
