@@ -38,8 +38,8 @@ see Ckan [homepage](http://ckan.org/), [documentation](http://docs.ckan.org/en/l
           throw new IOException(response.getError().getMessage());
       }
         
-      final PackageSearchResult packageSearchResult = response.getResult();
-      final Dataset[] results = packageSearchResult.getResults();
+      PackageSearchResult packageSearchResult = response.getResult();
+      Dataset[] results = packageSearchResult.getResults();
 
     }
 ```
