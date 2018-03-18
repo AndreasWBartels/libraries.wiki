@@ -31,17 +31,17 @@ see Ckan [homepage](http://ckan.org/), [documentation](http://docs.ckan.org/en/l
           .start(20)
           .rows(10)
           .build();
-      
-       PackageSearchResultResponse response = requestExecutor.execute(canceler, request);
+       
+      PackageSearchResultResponse response = requestExecutor.execute(canceler, request);
      
-        if (!response.isSuccess()) {
+      if (!response.isSuccess()) {
           throw new IOException(response.getError().getMessage());
-        }
-        
-        final PackageSearchResult packageSearchResult = response.getResult();
-        final Dataset[] results = packageSearchResult.getResults();
-
       }
+        
+      final PackageSearchResult packageSearchResult = response.getResult();
+      final Dataset[] results = packageSearchResult.getResults();
+
+    }
 ```
 
 ---
