@@ -1,4 +1,4 @@
-see Ckan [homepage](http://ckan.org/), [documentation](http://docs.ckan.org/en/latest/) and [github](https://github.com/ckan/ckan)
+About Ckan see [homepage](http://ckan.org/), [documentation](http://docs.ckan.org/en/latest/) and [github](https://github.com/ckan/ckan)
 
 ## maven
 ```
