@@ -11,7 +11,7 @@ see Ckan [homepage](http://ckan.org/), [documentation](http://docs.ckan.org/en/l
 
 ## usage
 
-`
+```
     ICanceler canceler = ICanceler.DummyCanceler;
     IResultProducer<PackageSearchResultResponse> responseProducer = (
         cancelable,
@@ -42,6 +42,7 @@ see Ckan [homepage](http://ckan.org/), [documentation](http://docs.ckan.org/en/l
        }
        final PackageSearchResult packageSearchResult = response.getResult();
        final Dataset[] results = packageSearchResult.getResults();
-`
+
+```
 
 ---
