@@ -32,9 +32,7 @@ see Ckan [homepage](http://ckan.org/), [documentation](http://docs.ckan.org/en/l
           .rows(10)
           .build();
       
-       PackageSearchResultResponse response = requestExecutor.execute(
-          canceler, //
-          request);
+       PackageSearchResultResponse response = requestExecutor.execute(canceler, request);
      
         if (!response.isSuccess()) {
           throw new IOException(response.getError().getMessage());
