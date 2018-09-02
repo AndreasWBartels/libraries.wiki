@@ -7,7 +7,7 @@
 <dependency>
   <groupId>net.anwiba.spatial</groupId>
   <artifactId>anwiba-spatial-data-gpsd</artifactId>
-  <version>1.0.76</version>
+  <version>1.0.154</version>
 </dependency>
 ```
 
