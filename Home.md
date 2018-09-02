@@ -10,7 +10,7 @@ Json serialization
 #### [Open Routing Service (ORS)](https://github.com/AndreasWBartels/libraries/wiki/ORS)
 #### [TopoJson](https://github.com/AndreasWBartels/libraries/wiki/TopoJson)
 
-## [Java preferences](https://github.com/AndreasWBartels/libraries/wiki/Java-Preferences)
+## [Java preferences](https://github.com/AndreasWBartels/libraries/wiki/Swing-Java-Preferences)
 
 ## [Swing Icons](https://github.com/AndreasWBartels/libraries/wiki/Swing-Icons)
 
