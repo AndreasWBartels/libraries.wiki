@@ -4,13 +4,13 @@ The eclipse project dependencies plugin, use the eclipse workspace model to visu
 
 ### Install
 
-[Download plugins](https://github.com/AndreasWBartels/libraries/wiki/plugins/anwiba-eclipse-distribution-1.0.126-distribution.zip)
+[Download plugins](https://github.com/AndreasWBartels/libraries/wiki/plugins/anwiba-eclipse-distribution-1.0.154-distribution.zip)
 
 Copy the following folders into your eclipse plugins folder
 
-* plugins/net.anwiba.eclipse.project.dependencies-1.0.126
-* plugins/net.anwiba.eclipse.libraries-1.0.126
-* plugins/net.anwiba.eclipse.commons-1.0.126
+* plugins/net.anwiba.eclipse.project.dependencies-1.0.154
+* plugins/net.anwiba.eclipse.libraries-1.0.154
+* plugins/net.anwiba.eclipse.commons-1.0.154
 
 [Download and install yed](https://www.yworks.com/products/yed/download)
 
