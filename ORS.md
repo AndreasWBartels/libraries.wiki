@@ -7,6 +7,6 @@ see [Open Routing Services API](https://go.openrouteservice.org/developers/)
 <dependency>
   <groupId>net.anwiba.spatial</groupId>
   <artifactId>anwiba-spatial-data-ors</artifactId>
-  <version>1.0.154</version>
+  <version>1.0.180</version>
 </dependency>
 ```

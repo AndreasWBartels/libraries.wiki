@@ -7,7 +7,7 @@ see [TopoJSON](https://github.com/topojson/topojson-specification/blob/master/RE
 <dependency>
   <groupId>net.anwiba.spatial</groupId>
   <artifactId>anwiba-spatial-data-topo-json</artifactId>
-  <version>1.0.126</version>
+  <version>1.0.180</version>
 </dependency>
 ```
 
