@@ -4,7 +4,7 @@
 <dependency>
   <groupId>net.anwiba.commons</groupId>
   <artifactId>anwiba-commons-swing-database-console</artifactId>
-  <version>1.0.180</version>
+  <version>1.0.185</version>
 </dependency>
 ```
 ### Swing SQL Console Component
