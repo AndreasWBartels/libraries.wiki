@@ -1,6 +1,6 @@
 ## gpsd
 
-[see GPSD-Projet](http://www.catb.org/gpsd/)
+[see GPSD-Project](http://www.catb.org/gpsd/)
 
 ## maven
 ```
