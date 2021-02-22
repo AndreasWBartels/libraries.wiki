@@ -14,6 +14,7 @@
             <configuration>
               <pakkage>net.anwiba.commons.json.schema.v1_0</pakkage>
               <comment>Copyright (c) 2016 by Andreas W. Bartels</comment>
+              <addJSSDFilesToCompileSourceRoot>true</addJSSDFilesToCompileSourceRoot>
             </configuration>
           </execution>
         </executions>
