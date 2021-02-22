@@ -12,6 +12,6 @@ see [TopoJSON](https://github.com/topojson/topojson-specification/blob/master/RE
 ```
 
 ## usage
-see tests for [read](https://github.com/AndreasWBartels/libraries/blob/master/spatial/core/data/Gis_Topo_Json/src/test/java/net/anwiba/spatial/topo/json/marshal/TopoJsonV01_0UnmarshallerTest.java)
+see tests for [read](https://github.com/AndreasWBartels/libraries/blob/master/spatial/core/data/topojson/src/test/java/net/anwiba/spatial/topo/json/marshal/TopoJsonV01_0UnmarshallerTest.java)
 
 ---
