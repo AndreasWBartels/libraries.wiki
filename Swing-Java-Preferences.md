@@ -3,13 +3,13 @@
 <dependency>
   <groupId>net.anwiba.commons</groupId>
   <artifactId>anwiba-commons-preferences</artifactId>
-  <version>1.0.185</version>
+  <version>1.1.121</version>
 </dependency>
 
 <dependency>
   <groupId>net.anwiba.commons</groupId>
   <artifactId>anwiba-commons-swing-preferences</artifactId>
-  <version>1.0.185</version>
+  <version>1.1.121</version>
 </dependency>
 ```
 

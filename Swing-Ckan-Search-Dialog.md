@@ -6,7 +6,7 @@ About Ckan see [homepage](http://ckan.org/), [documentation](http://docs.ckan.or
 <dependency>
   <groupId>net.anwiba.spatial</groupId>
   <artifactId>anwiba-spatial-swing-data-ckan</artifactId>
-  <version>1.0.185</version>
+  <version>1.1.121</version>
 </dependency>
 ```
 ### Swing Ckan Search Component

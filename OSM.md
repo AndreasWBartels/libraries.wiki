@@ -5,7 +5,7 @@
 <dependency>
   <groupId>net.anwiba.spatial</groupId>
   <artifactId>anwiba-spatial-data-osm</artifactId>
-  <version>1.0.185</version>
+  <version>1.1.121</version>
 </dependency>
 ```
 

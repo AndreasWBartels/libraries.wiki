@@ -3,7 +3,7 @@
       <plugin>
         <groupId>net.anwiba.commons.tools</groupId>
         <artifactId>anwiba-tools-definition-schema-json</artifactId>
-        <version>1.0.185</version>
+        <version>1.1.121</version>
         <executions>
           <execution>
             <id>generate</id>
