@@ -20,7 +20,7 @@
         </executions>
       </plugin>
 ```
-Complete Example: [see](https://github.com/AndreasWBartels/libraries/blob/master/commons/advanced/Commons_Json/pom.xml)
+Complete Example: [see](https://github.com/AndreasWBartels/libraries/blob/master/commons/advanced/json/pom.xml)
 
 
 Dependencies: [see](https://mvnrepository.com/artifact/net.anwiba.commons.tools/anwiba-tools-definition-schema-json)
