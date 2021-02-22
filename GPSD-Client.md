@@ -13,7 +13,7 @@
 
 ## usage
 
-[see](https://github.com/AndreasWBartels/libraries/blob/master/spatial/core/data/Gis_Gpsd/src/main/java/net/anwiba/spatial/gps/gpsd/GpsdFacade.java)
+[see](https://github.com/AndreasWBartels/libraries/blob/master/spatial/core/data/gpsd/src/main/java/net/anwiba/spatial/gps/gpsd/GpsdFacade.java)
 ``` 
   final GpsdFacade client = new GpsdFacade();
 
