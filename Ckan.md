@@ -5,7 +5,7 @@ About Ckan see [homepage](http://ckan.org/), [documentation](http://docs.ckan.or
 <dependency>
   <groupId>net.anwiba.spatial</groupId>
   <artifactId>anwiba-spatial-data-ckan</artifactId>
-  <version>1.0.126</version>
+  <version>1.1.121</version>
 </dependency>
 ```
 
